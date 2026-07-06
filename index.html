@@ -1,0 +1,438 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed-variant": "#413996",
+                      "on-background": "#161d1f",
+                      "surface-variant": "#dde4e6",
+                      "primary": "#ae2f34",
+                      "on-tertiary-container": "#2d2381",
+                      "on-tertiary-fixed": "#140067",
+                      "on-error-container": "#93000a",
+                      "primary-fixed": "#ffdad8",
+                      "surface-bright": "#f4fafd",
+                      "on-secondary-fixed-variant": "#00504c",
+                      "primary-fixed-dim": "#ffb3b0",
+                      "error-container": "#ffdad6",
+                      "on-secondary-container": "#006f69",
+                      "inverse-surface": "#2b3234",
+                      "surface": "#f4fafd",
+                      "surface-container-high": "#e2e9ec",
+                      "surface-dim": "#d4dbdd",
+                      "on-surface-variant": "#584140",
+                      "on-primary-container": "#6d0010",
+                      "tertiary-container": "#9790f2",
+                      "error": "#ba1a1a",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed": "#410006",
+                      "on-surface": "#161d1f",
+                      "tertiary": "#5952af",
+                      "on-error": "#ffffff",
+                      "background": "#f4fafd",
+                      "on-secondary-fixed": "#00201e",
+                      "inverse-primary": "#ffb3b0",
+                      "tertiary-fixed-dim": "#c5c0ff",
+                      "secondary-fixed": "#7cf6ec",
+                      "secondary-container": "#79f3ea",
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed": "#e3dfff",
+                      "secondary-fixed-dim": "#5dd9d0",
+                      "inverse-on-surface": "#ebf2f4",
+                      "outline": "#8c706f",
+                      "surface-container-highest": "#dde4e6",
+                      "outline-variant": "#e0bfbd",
+                      "surface-container-low": "#eef5f7",
+                      "on-tertiary": "#ffffff",
+                      "surface-container": "#e8eff1",
+                      "on-primary-fixed-variant": "#8c1520",
+                      "secondary": "#006a65",
+                      "primary-container": "#ff6b6b",
+                      "surface-tint": "#ae2f34"
+              },
+              "borderRadius": {
+                      "DEFAULT": "1rem",
+                      "lg": "2rem",
+                      "xl": "3rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "section-gap": "64px",
+                      "container-margin": "24px",
+                      "gutter": "16px",
+                      "unit": "8px",
+                      "card-padding": "24px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "display-xl": ["Plus Jakarta Sans"],
+                      "headline-lg": ["Plus Jakarta Sans"],
+                      "label-bold": ["Plus Jakarta Sans"],
+                      "title-md": ["Plus Jakarta Sans"],
+                      "headline-lg-mobile": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "label-bold": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "title-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    }catch(_e){}</script></head><body class="mesh-bg text-on-background font-body-md overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<div id="particle-container"></div>
+
+<!-- Navigation -->
+<nav class="fixed top-0 left-1/2 -translate-x-1/2 w-[90%] max-w-7xl z-50 flex justify-between items-center px-8 py-3 mt-6 mx-auto rounded-full glass shadow-[0_20px_50px_rgba(174,47,52,0.15)] transition-all duration-300">
+    <div class="flex items-center gap-2">
+        <span class="font-display-xl text-title-md font-extrabold tracking-tighter text-primary">FriendScoops</span>
+    </div>
+    <div class="hidden md:flex items-center gap-8">
+        <a class="text-primary font-bold border-b-2 border-primary font-body-lg text-body-lg" href="#home">Home</a>
+        <a class="text-on-surface/80 hover:text-primary transition-all font-body-lg text-body-lg" href="#menu">Menu</a>
+        <a class="text-on-surface/80 hover:text-primary transition-all font-body-lg text-body-lg" href="#gallery">Gallery</a>
+        <a class="text-on-surface/80 hover:text-primary transition-all font-body-lg text-body-lg" href="#about">About</a>
+        <a class="text-on-surface/80 hover:text-primary transition-all font-body-lg text-body-lg" href="#contact">Contact</a>
+    </div>
+    <div class="flex items-center gap-4">
+        <button class="p-2 rounded-full hover:bg-white/50 transition-colors flex items-center justify-center" onclick="uiController.toggleTheme()">
+            <span class="material-symbols-outlined" id="theme-icon" data-original-icon="dark_mode">dark_mode</span>
+        </button>
+        <button onclick="uiController.toggleCart()" class="relative bg-primary text-on-primary px-6 py-2 rounded-full font-label-bold text-label-bold hover:scale-105 transition-transform active:scale-95 shadow-lg shadow-primary/20 flex items-center gap-2">
+            <span class="material-symbols-outlined text-[20px]" data-original-icon="shopping_basket">shopping_basket</span>
+            <span class="">Scoop Now</span>
+            <span id="cart-counter" class="absolute -top-1 -right-1 bg-secondary-fixed text-on-secondary-fixed text-[10px] w-5 h-5 flex items-center justify-center rounded-full border-2 border-white font-black scale-0 transition-transform duration-300">0</span>
+        </button>
+    </div>
+</nav>
+
+<!-- Cart Overlay & Drawer -->
+<div id="cart-overlay" onclick="uiController.toggleCart()" class="fixed inset-0 bg-black/20 backdrop-blur-sm z-[60]"></div>
+<aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md glass border-l border-white/20 z-[70] shadow-2xl flex flex-col">
+    <div class="p-8 border-b border-white/20 flex justify-between items-center">
+        <div>
+            <h2 class="font-headline-lg text-title-md">Your Squad Bucket</h2>
+            <p class="text-body-md text-on-surface-variant">The anti-date collection</p>
+        </div>
+        <button onclick="uiController.toggleCart()" class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-white/50 transition-colors">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+    </div>
+    
+    <div id="cart-items" class="flex-1 overflow-y-auto p-8 space-y-6">
+        <!-- Empty state -->
+        <div id="cart-empty" class="h-full flex flex-col items-center justify-center text-center space-y-4">
+            <span class="material-symbols-outlined text-[64px] text-on-surface-variant opacity-20">no_food</span>
+            <p class="text-on-surface-variant">Your bucket is as empty as a rom-com without a meet-cute. <br><br>Add some scoops to start the party!</p>
+        </div>
+    </div>
+
+    <div id="cart-footer" class="p-8 border-t border-white/20 space-y-4 hidden">
+        <div class="flex justify-between items-center">
+            <span class="font-label-bold">Bucket Total</span>
+            <span id="cart-total" class="font-title-md text-primary">$0.00</span>
+        </div>
+        <div class="p-4 rounded-lg bg-secondary-container/20 border border-secondary-container/30">
+            <p class="text-[12px] flex items-center gap-2 text-on-secondary-container">
+                <span class="material-symbols-outlined text-[16px]">info</span>
+                Group discount (3+ scoops) applied automatically!
+            </p>
+        </div>
+        <button onclick="uiController.proceedToPay()" class="w-full py-4 bg-primary text-on-primary rounded-full font-label-bold hover:scale-105 transition-all shadow-xl shadow-primary/30">
+            Proceed to Checkout
+        </button>
+    </div>
+</aside>
+
+<!-- Payment Verification Modal -->
+<div id="checkout-modal" class="fixed inset-0 z-[100] hidden items-center justify-center px-4">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-md" onclick="uiController.closeCheckout()"></div>
+    <div class="relative glass max-w-lg w-full p-8 rounded-2xl text-center space-y-8 animate-float">
+        <div class="w-24 h-24 bg-primary-container/30 rounded-full flex items-center justify-center mx-auto">
+            <span class="material-symbols-outlined text-[48px] text-primary">security_update_good</span>
+        </div>
+        <div class="space-y-4">
+            <h3 class="font-headline-lg text-headline-lg">Platonic Verification</h3>
+            <p class="text-body-lg text-on-surface-variant">Before we process your squad scoops, we must verify the vibe. <br><br><span class="font-bold text-primary">Are you currently on a date?</span></p>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+            <button onclick="uiController.completePayment()" class="py-4 bg-secondary text-on-secondary rounded-xl font-label-bold hover:opacity-90">No, just Besties! ✌️</button>
+            <button onclick="uiController.failedVerification()" class="py-4 border-2 border-primary text-primary rounded-xl font-label-bold hover:bg-primary/10 transition-colors">Yes, we're in love. ❤️</button>
+        </div>
+        <p class="text-[12px] text-on-surface-variant italic">Note: Lovebirds are subject to the "Romance Tax" (100% surcharge).</p>
+    </div>
+</div>
+
+<!-- Hero Section -->
+<section class="relative pt-40 pb-20 px-container-margin min-h-screen flex items-center overflow-hidden" id="home">
+<div class="max-w-7xl mx-auto w-full grid md:grid-cols-2 gap-gutter items-center">
+<div class="space-y-8 z-10 reveal">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary-container/30 text-on-secondary-container border border-secondary-container/40">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span class="text-label-bold font-label-bold">PLUR: Peace, Love, Unity, Rejection of Couples</span>
+</div>
+<h1 class="font-display-xl text-display-xl md:text-[80px] leading-tight">
+                    Spoons for <span class="text-primary">Squads</span>,<br> Not Couples.
+                </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-lg">
+                    The only ice cream shop where "Third Wheeling" is a VIP status. Celebrate platonic love with flavors designed for sharing with your besties.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a class="px-8 py-4 bg-primary text-on-primary rounded-full font-label-bold text-label-bold shadow-xl shadow-primary/30 hover:scale-105 transition-all" href="#menu">Find Your Flavour</a>
+<a class="px-8 py-4 glass text-on-background rounded-full font-label-bold text-label-bold hover:bg-white transition-all" href="#about">See the Protocols</a>
+</div>
+</div>
+<div class="relative flex justify-center items-center h-[500px] reveal delay-200">
+<div class="absolute inset-0 bg-primary-container/20 blur-[100px] rounded-full"></div>
+<img class="w-full h-full object-contain animate-float drop-shadow-2xl relative z-10" data-alt="A hyper-realistic, 3D animated illustration of a giant, multi-scoop ice cream cone floating in mid-air. The scoops are vibrant colors like mint green, strawberry pink, and deep purple, dripping with glossy chocolate and topped with colorful friendship-themed sprinkles. Soft, volumetric lighting creates a dreamy atmosphere against a minimal, high-key studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT3m8o_nesDJS38nKDvmwV9RvFQ-1GHhtHD-uvIVNdhKnqoSLx9r0pfr1NWC6GCKgUQjBrM3IQlrUaMLmZJKtOvQaApr02Sinppyo1ZNoSNT9DFgVeHmTbwx3mJ_ir-M-uDTfyCY30Jj92bN33mArcASfZJZJbfrYLeP1gGf8sKEPFLqxBpOGBgq3X5TYFkYYXoOwFInhuc2tvc4TvLQDQwi3LUFjdEIrU0nMuifbmVaxXNylmkrYR">
+<div class="absolute -top-10 -right-10 glass p-6 rounded-xl animate-float delay-75 z-20">
+<span class="text-primary font-black text-title-md">100% Lovebird Free</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Protocols Section -->
+<section class="py-section-gap px-container-margin" id="about">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16 reveal">
+<h2 class="font-headline-lg text-headline-lg mb-4">The Friend-Zone Protocols</h2>
+<p class="text-body-lg text-on-surface-variant">Our house rules. We don't make them (we do), we just enforce them.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Card 1 -->
+<div class="glass p-card-padding rounded-lg reveal hover:scale-105 transition-all duration-300 group">
+<div class="w-16 h-16 rounded-full bg-secondary-container/40 flex items-center justify-center mb-6 text-secondary group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[32px]">group</span>
+</div>
+<h3 class="font-title-md text-title-md mb-3">Friends Welcome</h3>
+<p class="text-body-md text-on-surface-variant">Besties, bros, squads, and random acquaintances. If you aren't holding hands, you're in.</p>
+</div>
+<!-- Card 2 -->
+<div class="glass p-card-padding rounded-lg reveal delay-100 hover:scale-105 transition-all duration-300 group">
+<div class="w-16 h-16 rounded-full bg-primary-container/40 flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[32px]">heart_broken</span>
+</div>
+<h3 class="font-title-md text-title-md mb-3">Lovebirds Pay Double</h3>
+<p class="text-body-md text-on-surface-variant">Romantic tension is taxable. If you're planning a date, bring twice the cash.</p>
+</div>
+<!-- Card 3 -->
+<div class="glass p-card-padding rounded-lg reveal delay-200 hover:scale-105 transition-all duration-300 group">
+<div class="w-16 h-16 rounded-full bg-tertiary-container/40 flex items-center justify-center mb-6 text-tertiary group-hover:bg-tertiary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[32px]">groups</span>
+</div>
+<h3 class="font-title-md text-title-md mb-3">Group Discounts</h3>
+<p class="text-body-md text-on-surface-variant">The bigger the squad, the smaller the bill. 3+ people get 20% off all buckets.</p>
+</div>
+<!-- Card 4 -->
+<div class="glass p-card-padding rounded-lg reveal delay-300 hover:scale-105 transition-all duration-300 group">
+<div class="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-6 text-on-surface-variant group-hover:bg-on-surface-variant group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[32px]">photo_camera</span>
+</div>
+<h3 class="font-title-md text-title-md mb-3">Selfie Corner</h3>
+<p class="text-body-md text-on-surface-variant">Bestie Edition. No couples poses allowed. Must include at least 3 people or a dog.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Menu Section -->
+<section class="py-section-gap px-container-margin bg-white/30 backdrop-blur-sm" id="menu">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg mb-4">Our Exclusive Scoops</h2>
+<p class="text-body-lg text-on-surface-variant">Flavors that celebrate the bond of friendship. No room for romantic sharing here.</p>
+</div>
+<div class="flex gap-2 mt-8 md:mt-0">
+<button class="px-6 py-2 rounded-full border-2 border-primary text-primary font-label-bold text-label-bold hover:bg-primary hover:text-white transition-all">All</button>
+<button class="px-6 py-2 rounded-full glass font-label-bold text-label-bold">Choc-Bros</button>
+<button class="px-6 py-2 rounded-full glass font-label-bold text-label-bold">Fruity Friends</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Item 1 -->
+<div class="glass group rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 reveal">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A close-up shot of a gourmet ice cream bowl called 'BFF Brownie'. It features two giant scoops of dark chocolate ice cream with massive chunks of fudgy brownie and swirls of salty caramel. The bowl sits on a colorful, modern table with soft pastel lighting, aiming for a premium food-photography aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8YA0Nfe02yvJFF-FS_Ng09pYzBkF5TEhb41O2WofOxEe_e9wfKFMxHwxjcwNrUP7i_Pb348XeFXee3bUI_dyKac6S0z2GIXZyKXEXT4c7skaBQxukh6pqPX_8SV08KOuY9nsnzs7qVZk9_ri5c_7h5058C8whWNhIeRQ2q4UY6Ii2LS_7geolTOKU02YHXebGMd0v2fi1d3CKyNk1bpr9Bi9hVpC0RP2WgwDIigJaiK4G0W8t1wwa">
+<button class="favorite-btn absolute top-4 right-4 w-10 h-10 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="uiController.toggleFavorite(this)">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="p-card-padding">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-title-md text-title-md">BFF Brownie</h4>
+<span class="font-label-bold text-primary">$8.50</span>
+</div>
+<p class="text-body-md text-on-surface-variant mb-6">Double dark chocolate with fudge chunks. Best enjoyed while roasting each other.</p>
+<button onclick="cartManager.addToCart('BFF Brownie', 8.50)" class="w-full py-3 bg-secondary text-on-secondary rounded-lg font-label-bold hover:opacity-90 transition-opacity">Add to Bucket</button>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="glass group rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 reveal delay-100">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Vibrant strawberry and vanilla swirl ice cream served in a frosted glass cup. Topped with fresh strawberries and white chocolate shavings. The lighting is bright and cheerful, with a shallow depth of field highlighting the creamy texture. Part of a high-end social ice cream shop theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJBLIs6A--ye-Ix6ryAYDFscyW8y7hF65jbKrK7x1_7VSA-H_zi_hMs9shURiBNLFea2ZX9SI0rHtqPxiWmoyTKtW-1nV6cXB3BPy7iwLt7OKOHGK8IGU-Oafa9i579SpYsuS6OF9l_3AzW5Q9PXcRFw3PYnTB12jDa5ohQSMYz8y-jpqC5oUQWmJRqHLXulP7M_qGMPyPIjx1_aT7AIDXQXd1dLsvmWscOAi8rUa1-qL3XOk7CawB">
+<button class="favorite-btn absolute top-4 right-4 w-10 h-10 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="uiController.toggleFavorite(this)">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="p-card-padding">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-title-md text-title-md">Secret-Share Strawberry</h4>
+<span class="font-label-bold text-primary">$7.99</span>
+</div>
+<p class="text-body-md text-on-surface-variant mb-6">Sweet berry swirl with cream. Specifically balanced to help reveal deep secrets.</p>
+<button onclick="cartManager.addToCart('Secret-Share Strawberry', 7.99)" class="w-full py-3 bg-secondary text-on-secondary rounded-lg font-label-bold hover:opacity-90 transition-opacity">Add to Bucket</button>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="glass group rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 reveal delay-200">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A refreshing mint chocolate chip ice cream served in a fun, asymmetric bowl. The ice cream is a bright mint green with sharp dark chocolate shards. Sprinkled with silver edible dust to add a touch of exclusivity and premium feel. High-contrast lighting on a clean, modern surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpw6a2SBCekR9HEhMmJPvADRMi5PG-5O_oJBSHwwfh1AJgyJOUWmae6Qy3guaRh951wcGD0IrGd0V8CiJZ5QSwmW7CXA8uXaIlOJQ0HzN2N-fC49fqlMjrUwxmhki-YjA5K-hNvJR_3bmq8RqmGkou95i1Cf1hMZtXgSXtdJ2YM9dqFzVLTeSQ6vHYQvoHnBXuMLQvg4AaG7Yn7z4vgbPrpyJDwsfD8anw4NPlp7SLllBTW13CNDyI">
+<button class="favorite-btn absolute top-4 right-4 w-10 h-10 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" onclick="uiController.toggleFavorite(this)">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="p-card-padding">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-title-md text-title-md">Third-Wheel Mint</h4>
+<span class="font-label-bold text-primary">$6.50</span>
+</div>
+<p class="text-body-md text-on-surface-variant mb-6">Crisp mint to cool down that awkward romantic energy in the room.</p>
+<button onclick="cartManager.addToCart('Third-Wheel Mint', 6.50)" class="w-full py-3 bg-secondary text-on-secondary rounded-lg font-label-bold hover:opacity-90 transition-opacity">Add to Bucket</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Gallery Bento Grid -->
+<section class="py-section-gap px-container-margin" id="gallery">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16 reveal">
+<h2 class="font-headline-lg text-headline-lg mb-4">The Wall of Platonics</h2>
+<p class="text-body-lg text-on-surface-variant">Real squads, real scoops, zero roses.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 h-[600px] reveal">
+<div class="col-span-2 row-span-2 rounded-xl overflow-hidden glass group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A large group of five friends laughing hysterically while sharing a massive bucket of ice cream in a modern, brightly lit ice cream parlor. The interior features frosted glass partitions and neon signs saying 'Friends Only'. High-resolution, candid lifestyle photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8aPHj00jvbowa9JuSFKCe_o5RtQ-4kGY32q2CpMtIZigXQH4EiQO657h856pL8KMu1jtv-MGFdKVwfEgkEFBt01lqe3SYrhi7khGf5Z7S8fsz13r5YEBiKmBSxHkrlUdJtMjj5GBTO_Y5TE0R8Rw2D3AGsu6tIiyNGvYRrlLLOr7Apk1YxFo-gvd-1pG23YJJE_8TIjZbFfBjh1EfZ2iTy9d0V13js3WmCinBh-bunGuA-8YN9GO6">
+</div>
+<div class="rounded-xl overflow-hidden glass group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of three hands clinking different colored ice cream cones together against a blue sky. The lighting is sunny and optimistic, conveying a feeling of joy and friendship. Pastel colors dominate the palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUUztIKIlq2lTKzS6vy80mLMquJrifFQfKoamOk45OURwJm4vtPrnq9JrnK8OZIN91NcwgXPsMfjWwIjwh2jEkeHPWHR8SCQx6A4HG9X9AX9In2-562L4UKyRS59N7cw9zAhvkujMhkvHD2zHPcmX9W1jd3jboNLQFz0-6Ih8BOaB39wsCEhjAisDmWvHUSQAS9fUuOuFlDTTJb4eNs6BGO5tbAA33RmaZTevkgS7wZaMJi_XR7k-V">
+</div>
+<div class="rounded-xl overflow-hidden glass group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A candid shot of two best friends sitting in a modern booth, ignoring their phones and talking animatedly over a table covered in ice cream scoops. The environment is chic with minimal glass aesthetics and soft warm lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6_JLL6K-qnJSUL5mJztj4Lhx0nSP_loc_G9-yf6rW7VwpXui-AOQGyzSz02JnQwNjb8S5SrUfoQgZ7Ghig6wdfXJ3ZzBqMlBWLjPx-2vanMqdHpuyXCQDTgKaUCDev6Sw_mfi9lqdV6430hgYVvFEd_GCZtzGLGS332-luLcYXvvOXLXc3ml_W3AnWJ51c5QvpUn448e_zy926k4ph1gt33OrxoRM-hg-IPEoGwd60fwENWlR1y-Z">
+</div>
+<div class="col-span-2 rounded-xl overflow-hidden glass group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A long shot of the 'FriendScoops' storefront at night. The logo is glowing in vibrant red, and groups of friends are seen through the glass windows enjoying their time. A modern architectural marvel of glass and light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZM005dEN96QVX39-wWKE0-WZ6aO03vUCvvaeMMG_j9jSczXFBul9UmEGv6lJwlILW46dHBB-zk_hTIwvYNInMoSvw4BY4rZdQ6qtJ-9NUMyl0CBhtYghHq3E5LBCzhq-ByQKMdxTnK4fC1XqFGnVA-xyi8ye_8oNFajWJdNmswOjYzVfxCMDG-_Gx2_ZxUXoBRbuW9ymsxxnmfGxyOofGjrd-lc7CAUs3J6noqhD53f1vDdela3q8">
+</div>
+</div>
+</div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-section-gap px-container-margin bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-section-gap items-center">
+<div class="reveal">
+<h2 class="font-headline-lg text-headline-lg mb-8 leading-tight">What the Squads say.</h2>
+<div class="space-y-8">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[48px] opacity-30">format_quote</span>
+<div>
+<p class="text-title-md font-title-md mb-4 italic">"My best friend and I finally found a place without candle-lit dinners. The 'No Lovebirds' rule is a vibe."</p>
+<p class="font-label-bold">- Sarah &amp; Jess, Besties since '05</p>
+</div>
+</div>
+</div>
+</div>
+<div class="reveal delay-200">
+<div class="glass border-white/20 p-8 rounded-xl text-on-surface">
+<h3 class="text-title-md font-bold mb-6 text-primary">Join the Inner Circle</h3>
+<form class="space-y-4">
+<div>
+<label class="block font-label-bold mb-2">Squad Leader Name</label>
+<input class="w-full bg-white/50 border-0 rounded-lg focus:ring-2 focus:ring-primary py-3" placeholder="Enter your name" type="text">
+</div>
+<div>
+<label class="block font-label-bold mb-2">Your Squad Size</label>
+<select class="w-full bg-white/50 border-0 rounded-lg focus:ring-2 focus:ring-primary py-3">
+<option>BFF Duo (2)</option>
+<option>The Trio (3)</option>
+<option>The Full Entourage (4+)</option>
+</select>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-full font-label-bold hover:scale-105 transition-all shadow-lg" type="button">Get Invite Only Access</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section class="py-section-gap px-container-margin relative overflow-hidden" id="contact">
+<div class="max-w-3xl mx-auto glass p-12 rounded-xl text-center reveal">
+<h2 class="font-headline-lg text-headline-lg mb-4">Location &amp; Vibes</h2>
+<p class="text-body-lg text-on-surface-variant mb-12">Visit us in the heart of the Chill District. Remember: No kissing in the queue.</p>
+<div class="grid md:grid-cols-2 gap-8 mb-12 text-left">
+<div>
+<h4 class="font-label-bold text-primary mb-2">Our HQ</h4>
+<p class="text-body-md">123 Anti-Rose Lane<br>Frosty Heights, FH 90210</p>
+</div>
+<div>
+<h4 class="font-label-bold text-primary mb-2">Hours</h4>
+<p class="text-body-md">Mon-Fri: 2pm - Midnight<br>Sat-Sun: High Energy Only</p>
+</div>
+</div>
+<div class="h-64 rounded-xl overflow-hidden grayscale contrast-125 mb-8">
+<img class="w-full h-full object-cover" data-alt="A stylized, modern map of a city neighborhood with custom markers for 'FriendScoops'. The map uses a light-mode aesthetic with soft pastel colors and clean typography." data-location="Los Angeles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABQJPi9wuWDZu6bSdDewi2vIcGBrSCF44RhLi_eqcTjqQ2DC3KerZrH_-vbhEdGk7Md0LtSjyEJ1fcmtLaby46pLkO0gmKM5V7h0nG6ue8P0-5bcb8nn3nTH3A8M4W5y9Lm1RXjXbIpx0ruM1I5fWMgGb8eMOP3lxi8iULYUpOJ_lnRa42zhlEQhdOug-BIMRZ1DvJi2Cet5Y9Z9tAfl5_n0ia-KFNOMJ_zeFjuIG9ZgZhGMQ05uAo">
+</div>
+<button class="px-8 py-4 bg-primary text-on-primary rounded-full font-label-bold flex items-center gap-2 mx-auto hover:scale-105 transition-all">
+<span class="material-symbols-outlined">directions</span>
+                Navigate to Friendship
+            </button>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="w-full px-container-margin py-section-gap flex flex-col md:flex-row justify-between items-center gap-gutter bg-surface-container-lowest/80 backdrop-blur-lg border-t border-white/40">
+<div class="text-center md:text-left">
+<span class="font-display-xl text-title-md font-black text-primary block mb-2">FriendScoops</span>
+<p class="text-body-md text-on-surface-variant max-w-xs">© 2024 FriendScoops. No Lovebirds Allowed.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 text-on-surface-variant font-body-md">
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms</a>
+<a class="hover:text-primary transition-colors" href="#">Safety</a>
+<a class="hover:text-primary transition-colors" href="#">Careers</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</a>
+<a class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</a>
+</div>
+</footer>
+
+<!-- Back to top -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center translate-y-24 opacity-0 transition-all duration-300 z-50 hover:scale-110 active:scale-90" id="backToTop">
+<span class="material-symbols-outlined">arrow_upward</span>
+</button>
+
+<!-- Toast -->
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 px-6 py-3 glass rounded-full shadow-2xl translate-y-32 transition-all duration-500 z-[100] flex items-center gap-2" id="toast">
+<span class="material-symbols-outlined text-primary" id="toast-icon" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-label-bold" id="toast-text">Scoop added to favorites!</span>
+</div>
+
+<script src="script.js"></script></body></html>

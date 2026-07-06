@@ -1,0 +1,107 @@
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: #f4fafd;
+  color: #161d1f;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.mesh-bg {
+  background-image:
+    radial-gradient(circle at top left, rgba(255, 107, 107, 0.16), transparent 28%),
+    radial-gradient(circle at top right, rgba(121, 243, 234, 0.16), transparent 24%),
+    linear-gradient(135deg, #f4fafd 0%, #eef5f7 100%);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 12px 30px rgba(22, 29, 31, 0.08);
+}
+
+#particle-container {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.particle {
+  position: absolute;
+  border-radius: 9999px;
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.delay-75 { animation-delay: 0.75s; }
+.delay-100 { animation-delay: 1s; }
+.delay-200 { animation-delay: 2s; }
+.delay-300 { animation-delay: 3s; }
+
+.favorite-btn.active {
+  color: #ae2f34;
+}
+
+.favorite-btn.active span {
+  font-variation-settings: 'FILL' 1;
+}
+
+#cart-drawer {
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+}
+
+#cart-drawer.open {
+  transform: translateX(0);
+}
+
+#cart-overlay {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+#cart-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
